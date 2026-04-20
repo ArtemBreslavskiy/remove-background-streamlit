@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+
+# Data
+*.png
+*.jpg
+*.jpeg
+
+# Logs
+logs/
+
+# Model weights
+*.pt
+*.pth
+
+# Python
+__pycache__/
+*.pyc
+*.egg-info/
+
+# IDE
+.idea/
+.vscode/

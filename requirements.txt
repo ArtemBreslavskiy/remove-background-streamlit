@@ -1,0 +1,7 @@
+streamlit
+psycopg2-binary
+opencv-python
+pillow
+numpy
+torch
+pyyaml

@@ -1,0 +1,45 @@
+inference:
+  use_cuda: true
+  model_stride: 32
+  image_max_size: 1024
+  tta: true
+  tta_mode: 'flip'
+  add_noise: true
+  noise_std: 0.005
+  morphology_kernel_size: 3
+  blur_kernel_size: 5
+  resize_interpolation: 'LANCZOS'
+  final_threshold: 0.5
+
+logs:
+  default:
+    filename_pattern: "%Y%m%d_%H%M%S.log"
+    use_colors: false
+    console: true
+    console_level: "INFO"
+    file: true
+    file_level: "DEBUG"
+    max_bytes: 10485760
+    backup_count: 5
+    fmt: "[%(asctime)s.%(msecs)03d] - %(module)10s:%(lineno)-3d %(levelname)-7s - %(message)s"
+    datefmt: "%Y-%m-%d %H:%M:%S"
+    encoding: 'utf-8'
+
+  types:
+    app:
+      name: "remove_bg_app"
+      filename_pattern: "app_%Y%m%d_%H%M%S.log"
+      console_level: "INFO"
+      file_level: "DEBUG"
+
+    database:
+      name: "remove_bg_database"
+      filename_pattern: "database_%Y%m%d_%H%M%S.log"
+      console_level: "WARNING"
+      file_level: "DEBUG"
+
+    inference:
+      name: "remove_bg_inference"
+      filename_pattern: "inference_%Y%m%d_%H%M%S.log"
+      console_level: "INFO"
+      file_level: "DEBUG"
